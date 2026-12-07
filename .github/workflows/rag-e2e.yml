@@ -29,12 +29,8 @@ jobs:
           path: phi-2.Q4_K_M.llamafile
           key: phi-2-q4-k-m-llamafile
 
-      - name: Allow APE binaries (llamafile) to run on the runner
-        run: |
-          sudo wget -q -O /usr/bin/ape https://cosmo.zip/pub/cosmos/bin/ape-$(uname -m).elf
-          sudo chmod +x /usr/bin/ape
-          sudo sh -c "echo ':APE:M::MZqFpD::/usr/bin/ape:' >/proc/sys/fs/binfmt_misc/register" || true
-          sudo sh -c "echo ':APE-jart:M::jartsr::/usr/bin/ape:' >/proc/sys/fs/binfmt_misc/register" || true
+      - name: Show which Phi-2 llamafiles are available
+        run: curl -s https://huggingface.co/api/models/Mozilla/phi-2-llamafile | python -c "import json,sys; print([f['rfilename'] for f in json.load(sys.stdin).get('siblings', [])])"
 
       - name: Start Llamafile (Phi-2)
         run: |
