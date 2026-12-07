@@ -113,10 +113,10 @@ Retrieved parks:
   0.384  Parque Nacional do Viruá (RR)
 
 Answer:
-Parque Nacional Marinho dos Abrolhos (BA, Northeast) is the best park for you. It is Brazil's
-first marine national park and has the richest coral reefs in the South Atlantic. Humpback whales
-come here to breed and give birth, so you can see them in July to November. You can also enjoy
-scuba diving, snorkeling, whale watching and boat trips.
+Parque Nacional Marinho dos Abrolhos (BA, Northeast) is the best park for you. It is Brazil's first
+marine national park and has the richest coral reefs in the South Atlantic. You can see humpback
+whales here to breed and give birth, and enjoy scuba diving, snorkeling, whale watching and boat
+trips. The best time to visit is July to November, when the whales are most active.
 ```
 
 ```text
@@ -128,10 +128,10 @@ Retrieved parks:
   0.372  Parque Nacional do Jaú (AM)
 
 Answer:
-Parque Nacional do Jaú (AM, North) is the best option for a multi-day boat trip on a jungle river.
-It is one of the largest forest parks in South America and part of the UNESCO-listed Central Amazon
-Conservation Complex. It protects an entire blackwater river basin, reached on multi-day boat trips
-from Manaus or Novo Airão. Best time: all year; high water (May to July) allows canoeing in flooded forest.
+I recommend Parque Nacional do Jaú (AM, North) for a multi-day boat trip on a jungle river. It is one
+of the largest forest parks in South America and part of the UNESCO-listed Central Amazon Conservation
+Complex. It protects an entire blackwater river basin, reached on multi-day boat trips from Manaus or
+Novo Airão. Best time: all year; high water (May to July) allows canoeing in flooded forest.
 ```
 
 The retrieval step does the heavy lifting: a 2.7B-parameter model running on a CPU gives focused, factual answers because it only has to reason over three relevant parks.
