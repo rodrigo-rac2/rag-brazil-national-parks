@@ -30,12 +30,17 @@ jobs:
           key: phi-2-q4-k-m-llamafile
 
       - name: Show which Phi-2 llamafiles are available
-        run: curl -s https://huggingface.co/api/models/Mozilla/phi-2-llamafile | python -c "import json,sys; print([f['rfilename'] for f in json.load(sys.stdin).get('siblings', [])])"
+        run: |
+          curl -s "https://huggingface.co/api/models?search=phi-2-llamafile" | python -c "import json,sys; print([m['id'] for m in json.load(sys.stdin)])"
+          for r in mozilla-ai/phi-2-llamafile Mozilla/phi-2-llamafile jartine/phi-2-llamafile; do
+            echo "$r:"; curl -s "https://huggingface.co/api/models/$r" | python -c "import json,sys; d=json.load(sys.stdin); print(d.get('id'), [f['rfilename'] for f in d.get('siblings', [])])" || true
+          done
 
       - name: Start Llamafile (Phi-2)
         run: |
           nohup ./scripts/start_llamafile.sh > llamafile.log 2>&1 &
           for i in $(seq 1 120); do
+            if ! pgrep -f llamafile > /dev/null; then echo "llamafile exited"; cat llamafile.log; exit 1; fi
             if curl -sf http://127.0.0.1:8080/v1/models > /dev/null; then echo "LLM server is up"; exit 0; fi
             sleep 5
           done
