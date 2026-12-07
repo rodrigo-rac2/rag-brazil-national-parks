@@ -1,0 +1,63 @@
+name: RAG end-to-end
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  rag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies (CPU-only PyTorch)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Cache the Phi-2 llamafile
+        uses: actions/cache@v4
+        with:
+          path: phi-2.Q4_K_M.llamafile
+          key: phi-2-q4-k-m-llamafile
+
+      - name: Allow APE binaries (llamafile) to run on the runner
+        run: |
+          sudo wget -q -O /usr/bin/ape https://cosmo.zip/pub/cosmos/bin/ape-$(uname -m).elf
+          sudo chmod +x /usr/bin/ape
+          sudo sh -c "echo ':APE:M::MZqFpD::/usr/bin/ape:' >/proc/sys/fs/binfmt_misc/register" || true
+          sudo sh -c "echo ':APE-jart:M::jartsr::/usr/bin/ape:' >/proc/sys/fs/binfmt_misc/register" || true
+
+      - name: Start Llamafile (Phi-2)
+        run: |
+          nohup ./scripts/start_llamafile.sh > llamafile.log 2>&1 &
+          for i in $(seq 1 120); do
+            if curl -sf http://127.0.0.1:8080/v1/models > /dev/null; then echo "LLM server is up"; exit 0; fi
+            sleep 5
+          done
+          echo "LLM server did not start"; cat llamafile.log; exit 1
+
+      - name: Ask the command-line app
+        run: |
+          python app.py "I want to see humpback whales and go diving"
+          python app.py --region North "I want a multi-day boat trip on a jungle river"
+
+      - name: Execute the notebook
+        run: jupyter nbconvert --to notebook --execute --inplace rag_brazil_parks.ipynb
+
+      - name: Upload the executed notebook
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: executed-notebook
+          path: |
+            rag_brazil_parks.ipynb
+            llamafile.log

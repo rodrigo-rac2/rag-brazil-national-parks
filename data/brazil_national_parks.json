@@ -1,0 +1,432 @@
+[
+  {
+    "name": "Parque Nacional do Itatiaia",
+    "state": "RJ, MG",
+    "region": "Southeast",
+    "biome": "Atlantic Forest",
+    "established": 1937,
+    "description": "Brazil's first national park, set in the Mantiqueira mountains between Rio de Janeiro and Minas Gerais. The lower part has Atlantic Forest, waterfalls such as Véu da Noiva and natural pools, while the high plateau has rocky fields, cold nights and the peak of Agulhas Negras and the Prateleiras rock formations.",
+    "activities": "mountain hiking, rock scrambling, waterfalls, birdwatching",
+    "best_time": "May to September for clear, dry mountain days"
+  },
+  {
+    "name": "Parque Nacional do Iguaçu",
+    "state": "PR",
+    "region": "South",
+    "biome": "Atlantic Forest",
+    "established": 1939,
+    "description": "UNESCO World Heritage Site on the border with Argentina, protecting the Brazilian side of the Iguaçu Falls, one of the largest waterfall systems in the world. Walkways lead close to the Devil's Throat, and the surrounding subtropical forest is home to coatis, toucans and butterflies.",
+    "activities": "waterfall viewing, boat trips under the falls, short walking trails, wildlife spotting",
+    "best_time": "All year; the falls carry the most water in the rainy months"
+  },
+  {
+    "name": "Parque Nacional da Serra dos Órgãos",
+    "state": "RJ",
+    "region": "Southeast",
+    "biome": "Atlantic Forest",
+    "established": 1939,
+    "description": "Mountain park near Teresópolis and Petrópolis known for granite peaks such as Dedo de Deus. It is a birthplace of Brazilian rock climbing and has the classic multi-day Petrópolis to Teresópolis traverse through cloud forest and high-altitude grasslands.",
+    "activities": "rock climbing, multi-day trekking, waterfalls, camping",
+    "best_time": "May to September, the drier season"
+  },
+  {
+    "name": "Parque Nacional da Tijuca",
+    "state": "RJ",
+    "region": "Southeast",
+    "biome": "Atlantic Forest",
+    "established": 1961,
+    "description": "One of the largest urban forests in the world, inside the city of Rio de Janeiro. It includes Corcovado mountain with the Christ the Redeemer statue, the Pedra da Gávea and Pedra Bonita viewpoints, and a forest replanted in the 19th century to protect the city's water supply.",
+    "activities": "urban hiking, viewpoints, hang gliding from Pedra Bonita, waterfalls",
+    "best_time": "All year; mornings in the drier winter months are clearest"
+  },
+  {
+    "name": "Parque Nacional da Serra da Bocaina",
+    "state": "RJ, SP",
+    "region": "Southeast",
+    "biome": "Atlantic Forest",
+    "established": 1971,
+    "description": "Large Atlantic Forest park reaching from the mountains down to the sea near Paraty. It protects stretches of the colonial Trilha do Ouro (Gold Trail) and the beaches and natural pools around Trindade.",
+    "activities": "historical trekking, beaches, natural pools, waterfalls",
+    "best_time": "April to October for trekking"
+  },
+  {
+    "name": "Parque Nacional do Caparaó",
+    "state": "MG, ES",
+    "region": "Southeast",
+    "biome": "Atlantic Forest",
+    "established": 1961,
+    "description": "Home to the Pico da Bandeira, the third highest peak in Brazil. Many visitors start the climb before dawn to watch the sunrise above a sea of clouds, and the park has cold high-altitude campsites and clear mountain waterfalls.",
+    "activities": "summit hiking, sunrise climbs, camping, waterfalls",
+    "best_time": "May to August for clear skies, with very cold nights"
+  },
+  {
+    "name": "Parque Nacional da Serra da Canastra",
+    "state": "MG",
+    "region": "Southeast",
+    "biome": "Cerrado",
+    "established": 1972,
+    "description": "High plateau where the São Francisco River is born. The river drops over the Casca d'Anta waterfall, and the open grasslands are good for spotting maned wolves, giant anteaters and rheas. The region is famous for its artisanal Canastra cheese.",
+    "activities": "waterfalls, wildlife spotting, 4x4 trips, food tourism",
+    "best_time": "April to October, the dry season"
+  },
+  {
+    "name": "Parque Nacional da Serra do Cipó",
+    "state": "MG",
+    "region": "Southeast",
+    "biome": "Cerrado",
+    "established": 1984,
+    "description": "Easy-to-reach park about 100 km from Belo Horizonte with rocky fields (campos rupestres) rich in endemic plants. Trails lead to the Cachoeira da Farofa waterfall and the narrow Bandeirinhas canyon.",
+    "activities": "hiking, mountain biking, waterfalls, swimming",
+    "best_time": "April to September; waterfalls are fullest at the end of the rains"
+  },
+  {
+    "name": "Parque Nacional Cavernas do Peruaçu",
+    "state": "MG",
+    "region": "Southeast",
+    "biome": "Cerrado",
+    "established": 1999,
+    "description": "Park with some of the largest caves in Brazil, including the Janelão cave with giant skylights and a forest growing inside it. The canyon walls also hold thousands of prehistoric rock paintings.",
+    "activities": "guided caving, archaeology, canyon hiking",
+    "best_time": "April to October, the dry season"
+  },
+  {
+    "name": "Parque Nacional Grande Sertão Veredas",
+    "state": "MG, BA",
+    "region": "Southeast",
+    "biome": "Cerrado",
+    "established": 1989,
+    "description": "Remote park protecting the veredas, palm-lined wetlands of buriti palms in the Cerrado, made famous by João Guimarães Rosa's novel Grande Sertão: Veredas. Visitors are few and the landscape is wide open savanna.",
+    "activities": "remote overland travel, birdwatching, literary tourism",
+    "best_time": "May to September"
+  },
+  {
+    "name": "Parque Nacional das Sempre-Vivas",
+    "state": "MG",
+    "region": "Southeast",
+    "biome": "Cerrado",
+    "established": 2002,
+    "description": "Park in the Espinhaço mountain range near Diamantina named after the everlasting flowers (sempre-vivas) that grow in its rocky fields. It has quiet trails, waterfalls and very high plant diversity.",
+    "activities": "hiking, botany, waterfalls",
+    "best_time": "April to September"
+  },
+  {
+    "name": "Parque Nacional da Restinga de Jurubatiba",
+    "state": "RJ",
+    "region": "Southeast",
+    "biome": "Atlantic Forest",
+    "established": 1998,
+    "description": "Coastal park protecting restinga, a sandy coastal vegetation, and a chain of coastal lagoons with dark, tea-colored water near Macaé. It is a flat, easy landscape for walks and birdwatching.",
+    "activities": "coastal walks, lagoons, birdwatching",
+    "best_time": "All year"
+  },
+  {
+    "name": "Parque Nacional de Aparados da Serra",
+    "state": "RS, SC",
+    "region": "South",
+    "biome": "Atlantic Forest",
+    "established": 1959,
+    "description": "Home of the Itaimbezinho canyon, a sheer basalt canyon several kilometers long with waterfalls dropping from the edge of the plateau. Rim trails give dramatic views, and the canyon floor trail follows the river.",
+    "activities": "canyon rim hiking, canyon floor trekking, photography",
+    "best_time": "April to August for clear views; fog is common in summer"
+  },
+  {
+    "name": "Parque Nacional da Serra Geral",
+    "state": "RS, SC",
+    "region": "South",
+    "biome": "Atlantic Forest",
+    "established": 1992,
+    "description": "Neighbor to Aparados da Serra, home to the Fortaleza canyon with huge cliffs and views that on clear days reach the Atlantic coast. Cool grasslands with araucaria pine forests surround the canyon edges.",
+    "activities": "canyon viewpoints, hiking, photography",
+    "best_time": "April to August"
+  },
+  {
+    "name": "Parque Nacional de São Joaquim",
+    "state": "SC",
+    "region": "South",
+    "biome": "Atlantic Forest",
+    "established": 1961,
+    "description": "One of the coldest places in Brazil, where frost and occasional snow happen in winter. The Morro da Igreja viewpoint overlooks the Pedra Furada, a natural rock arch, and the highlands are known for araucaria forests and apple orchards.",
+    "activities": "viewpoints, winter cold-weather tourism, hiking",
+    "best_time": "June to August for frost and a chance of snow"
+  },
+  {
+    "name": "Parque Nacional da Lagoa do Peixe",
+    "state": "RS",
+    "region": "South",
+    "biome": "Pampa",
+    "established": 1986,
+    "description": "Coastal lagoon on the Rio Grande do Sul shore that is a key stopover for migratory shorebirds from North America and Patagonia, plus flamingos and black-necked swans. One of the best birdwatching spots in southern Brazil.",
+    "activities": "birdwatching, coastal walks, photography",
+    "best_time": "September to April for migratory birds"
+  },
+  {
+    "name": "Parque Nacional do Superagui",
+    "state": "PR",
+    "region": "South",
+    "biome": "Atlantic Forest",
+    "established": 1989,
+    "description": "Island park reached by boat from Paranaguá, with long wild beaches, mangroves and some of the best-preserved coastal Atlantic Forest. It is home to the endangered black-faced lion tamarin and to traditional fishing villages.",
+    "activities": "boat trips, wild beaches, dolphin watching, community tourism",
+    "best_time": "September to April"
+  },
+  {
+    "name": "Parque Nacional da Chapada dos Veadeiros",
+    "state": "GO",
+    "region": "Center-West",
+    "biome": "Cerrado",
+    "established": 1961,
+    "description": "UNESCO World Heritage Site on one of the oldest plateaus in South America, with quartz rock fields, canyons and many waterfalls, including the tall Salto do Rio Preto. Trails start from the village of São Jorge.",
+    "activities": "waterfall hiking, swimming, canyon trails, stargazing",
+    "best_time": "May to September for dry trails; December to March for full waterfalls"
+  },
+  {
+    "name": "Parque Nacional das Emas",
+    "state": "GO",
+    "region": "Center-West",
+    "biome": "Cerrado",
+    "established": 1961,
+    "description": "UNESCO World Heritage Site of open Cerrado grassland named after the rheas (emas) that roam it. Famous for termite mounds that glow at night with bioluminescent beetle larvae, and for sightings of giant anteaters, maned wolves and pampas deer.",
+    "activities": "wildlife safaris, night bioluminescence viewing, birdwatching",
+    "best_time": "October to November for glowing termite mounds; dry season for wildlife"
+  },
+  {
+    "name": "Parque Nacional da Chapada dos Guimarães",
+    "state": "MT",
+    "region": "Center-West",
+    "biome": "Cerrado",
+    "established": 1989,
+    "description": "Sandstone cliffs and red canyons close to Cuiabá. The Véu de Noiva waterfall drops from the plateau edge, and the park also has caves, sandstone formations and wide views over the lowlands near the geographic center of South America.",
+    "activities": "waterfalls, viewpoints, caves, hiking",
+    "best_time": "April to September"
+  },
+  {
+    "name": "Parque Nacional do Pantanal Matogrossense",
+    "state": "MT",
+    "region": "Center-West",
+    "biome": "Pantanal",
+    "established": 1981,
+    "description": "Part of the UNESCO-listed Pantanal Conservation Area, the world's largest tropical wetland. Reached mainly by boat, it has huge concentrations of caimans, capybaras, giant otters and waterbirds such as the jabiru stork.",
+    "activities": "boat safaris, wildlife photography, birdwatching",
+    "best_time": "July to October, when water levels drop and animals gather"
+  },
+  {
+    "name": "Parque Nacional de Brasília",
+    "state": "DF",
+    "region": "Center-West",
+    "biome": "Cerrado",
+    "established": 1961,
+    "description": "Cerrado park on the edge of the capital that protects the water supply of Brasília. Locals call it Água Mineral because of its spring-fed swimming pools. An easy half-day escape from the city.",
+    "activities": "spring-fed pools, short trails, running, wildlife spotting",
+    "best_time": "All year"
+  },
+  {
+    "name": "Parque Nacional da Chapada Diamantina",
+    "state": "BA",
+    "region": "Northeast",
+    "biome": "Caatinga, Cerrado, Atlantic Forest",
+    "established": 1985,
+    "description": "Table mountains, canyons and rivers in the heart of Bahia, in a region shaped by 19th-century diamond mining. Highlights are the Cachoeira da Fumaça, one of the tallest waterfalls in Brazil, and the multi-day Vale do Pati trek staying in local homes.",
+    "activities": "multi-day trekking, waterfalls, caves, swimming in river pools",
+    "best_time": "April to October for trekking"
+  },
+  {
+    "name": "Parque Nacional Marinho dos Abrolhos",
+    "state": "BA",
+    "region": "Northeast",
+    "biome": "Coastal and Marine",
+    "established": 1983,
+    "description": "Brazil's first marine national park, an archipelago off southern Bahia with the richest coral reefs in the South Atlantic. Humpback whales come here to breed and give birth.",
+    "activities": "scuba diving, snorkeling, whale watching, boat trips",
+    "best_time": "July to November for humpback whales"
+  },
+  {
+    "name": "Parque Nacional e Histórico do Monte Pascoal",
+    "state": "BA",
+    "region": "Northeast",
+    "biome": "Atlantic Forest",
+    "established": 1961,
+    "description": "Protects Monte Pascoal, the first land sighted by Portuguese navigator Pedro Álvares Cabral in 1500. The park overlaps the territory of the Pataxó people, who guide visitors on forest trails.",
+    "activities": "history, Indigenous community tourism, forest trails",
+    "best_time": "September to March"
+  },
+  {
+    "name": "Parque Nacional da Serra da Capivara",
+    "state": "PI",
+    "region": "Northeast",
+    "biome": "Caatinga",
+    "established": 1979,
+    "description": "UNESCO World Heritage Site with the largest concentration of prehistoric rock paintings in the Americas, in canyons of the dry Caatinga. Well-built trails and walkways lead to hundreds of painted rock shelters near São Raimundo Nonato.",
+    "activities": "archaeology, rock art, canyon hiking, museums",
+    "best_time": "March to July, after the rains when the Caatinga is green"
+  },
+  {
+    "name": "Parque Nacional de Sete Cidades",
+    "state": "PI",
+    "region": "Northeast",
+    "biome": "Cerrado, Caatinga",
+    "established": 1961,
+    "description": "Park of strange sandstone rock formations grouped into seven 'cities' that look like ruins, animals and faces, with rock inscriptions and natural pools. A good stop on the road between Teresina and the coast.",
+    "activities": "hiking, cycling, rock formations, waterfall",
+    "best_time": "May to October"
+  },
+  {
+    "name": "Parque Nacional Serra das Confusões",
+    "state": "PI",
+    "region": "Northeast",
+    "biome": "Caatinga",
+    "established": 1998,
+    "description": "One of the largest protected areas of the Caatinga, with rugged canyons, caves and rock art. Very remote and with little infrastructure, suited to adventurous travelers.",
+    "activities": "remote hiking, caves, rock art",
+    "best_time": "March to July"
+  },
+  {
+    "name": "Parque Nacional de Ubajara",
+    "state": "CE",
+    "region": "Northeast",
+    "biome": "Caatinga, Atlantic Forest",
+    "established": 1959,
+    "description": "Small park in the Ibiapaba mountains known for the Ubajara cave, reached by a cable car or a steep trail through humid forest, with waterfalls along the way.",
+    "activities": "cave visits, cable car, waterfalls, hiking",
+    "best_time": "January to June for waterfalls"
+  },
+  {
+    "name": "Parque Nacional de Jericoacoara",
+    "state": "CE",
+    "region": "Northeast",
+    "biome": "Coastal and Marine",
+    "established": 2002,
+    "description": "Coastal park around the beach village of Jericoacoara, with large dunes, the Pedra Furada rock arch and lagoons nearby. Strong steady winds make it a world-class kitesurfing and windsurfing spot, and sunset from the dune is a daily ritual.",
+    "activities": "kitesurfing, windsurfing, dune walks, beaches",
+    "best_time": "July to December for wind; all year for beaches"
+  },
+  {
+    "name": "Parque Nacional Marinho de Fernando de Noronha",
+    "state": "PE",
+    "region": "Northeast",
+    "biome": "Coastal and Marine",
+    "established": 1988,
+    "description": "Volcanic archipelago in the Atlantic and UNESCO World Heritage Site with some of Brazil's most famous beaches, such as Baía do Sancho, clear water for diving and resident spinner dolphins. Visitor numbers are controlled and fees are charged.",
+    "activities": "scuba diving, snorkeling, dolphin watching, beaches",
+    "best_time": "August to December for calm, clear water"
+  },
+  {
+    "name": "Parque Nacional do Catimbau",
+    "state": "PE",
+    "region": "Northeast",
+    "biome": "Caatinga",
+    "established": 2002,
+    "description": "Caatinga park in the interior of Pernambuco with sandstone canyons, rock formations and many prehistoric rock art sites, often called a smaller cousin of Serra da Capivara.",
+    "activities": "hiking, rock art, rock formations",
+    "best_time": "April to August"
+  },
+  {
+    "name": "Parque Nacional da Furna Feia",
+    "state": "RN",
+    "region": "Northeast",
+    "biome": "Caatinga",
+    "established": 2012,
+    "description": "Young park protecting one of the largest cave systems in the Caatinga of Rio Grande do Norte, with hundreds of limestone caves.",
+    "activities": "caving, Caatinga trails",
+    "best_time": "May to October"
+  },
+  {
+    "name": "Parque Nacional dos Lençóis Maranhenses",
+    "state": "MA",
+    "region": "Northeast",
+    "biome": "Coastal and Marine",
+    "established": 1981,
+    "description": "A vast field of white sand dunes along the coast of Maranhão that fills with turquoise rainwater lagoons after the rainy season. Visitors swim in the lagoons, take 4x4 tours from Barreirinhas or Santo Amaro, and fly over the dunes.",
+    "activities": "dune hiking, lagoon swimming, 4x4 tours, scenic flights",
+    "best_time": "June to September, when the lagoons are full"
+  },
+  {
+    "name": "Parque Nacional da Chapada das Mesas",
+    "state": "MA",
+    "region": "Northeast",
+    "biome": "Cerrado",
+    "established": 2005,
+    "description": "Cerrado park near Carolina, named after its flat-topped table mountains. It is known for large, powerful waterfalls such as São Romão and Prata, and clear-water swimming spots.",
+    "activities": "waterfalls, swimming, viewpoints, hiking",
+    "best_time": "May to October"
+  },
+  {
+    "name": "Parque Nacional do Jaú",
+    "state": "AM",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 1980,
+    "description": "One of the largest forest parks in South America and part of the UNESCO-listed Central Amazon Conservation Complex. It protects an entire blackwater river basin, reached on multi-day boat trips from Manaus or Novo Airão.",
+    "activities": "river expeditions, jungle trekking, wildlife spotting",
+    "best_time": "All year; high water (May to July) allows canoeing in flooded forest"
+  },
+  {
+    "name": "Parque Nacional de Anavilhanas",
+    "state": "AM",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 2008,
+    "description": "One of the largest river archipelagos in the world, with hundreds of islands in the Rio Negro near Novo Airão, about three hours from Manaus. Popular for boat trips, flooded forest canoeing and seeing pink river dolphins.",
+    "activities": "boat trips, canoeing, pink river dolphins, jungle lodges",
+    "best_time": "All year; September to January for river beaches"
+  },
+  {
+    "name": "Parque Nacional do Pico da Neblina",
+    "state": "AM",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 1979,
+    "description": "Park on the border with Venezuela that holds Pico da Neblina, the highest mountain in Brazil. The expedition to the summit crosses Yanomami Indigenous territory and is done with Yanomami guides.",
+    "activities": "expedition mountaineering, jungle trekking, Indigenous community tourism",
+    "best_time": "November to March for fewer rains"
+  },
+  {
+    "name": "Parque Nacional do Monte Roraima",
+    "state": "RR",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 1989,
+    "description": "Protects the Brazilian side of Mount Roraima, a giant flat-topped tepui at the triple border of Brazil, Venezuela and Guyana. The usual multi-day trek to the summit starts on the Venezuelan side.",
+    "activities": "multi-day trekking, tepui landscapes, camping",
+    "best_time": "December to April, the drier months"
+  },
+  {
+    "name": "Parque Nacional do Viruá",
+    "state": "RR",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 1998,
+    "description": "Amazon park of white-sand forests, campinaranas and flooded areas along the BR-174 highway in Roraima, with very high bird diversity.",
+    "activities": "birdwatching, river trips, forest trails",
+    "best_time": "October to March"
+  },
+  {
+    "name": "Parque Nacional Montanhas do Tumucumaque",
+    "state": "AP, PA",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 2002,
+    "description": "One of the largest tropical forest national parks in the world, in the far north of Brazil near French Guiana and Suriname. Almost untouched forest and rivers with rapids, visited only on organized river expeditions.",
+    "activities": "river expeditions, wilderness",
+    "best_time": "August to December"
+  },
+  {
+    "name": "Parque Nacional da Amazônia",
+    "state": "PA, AM",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 1974,
+    "description": "Rainforest park on the Tapajós River near Itaituba, with trails, rapids and wildlife such as primates and giant otters along the clear-water river.",
+    "activities": "jungle trails, river trips, wildlife spotting",
+    "best_time": "July to November, the drier season"
+  },
+  {
+    "name": "Parque Nacional da Serra do Divisor",
+    "state": "AC",
+    "region": "North",
+    "biome": "Amazon",
+    "established": 1989,
+    "description": "The westernmost point of Brazil, on the border with Peru. A hilly Amazon park with waterfalls and very high biodiversity, reached by boat from Cruzeiro do Sul.",
+    "activities": "river trips, waterfalls, jungle trekking, community tourism",
+    "best_time": "May to October"
+  }
+]
