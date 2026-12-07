@@ -56,16 +56,16 @@ class ParksRAG:
         self._index()
 
     def _index(self) -> None:
+        vectors = self.encoder.encode([park_to_text(p) for p in self.parks])
         if self.qdrant.collection_exists(COLLECTION):
             self.qdrant.delete_collection(COLLECTION)
         self.qdrant.create_collection(
             collection_name=COLLECTION,
             vectors_config=models.VectorParams(
-                size=self.encoder.get_sentence_embedding_dimension(),
+                size=len(vectors[0]),  # 384 for all-MiniLM-L6-v2
                 distance=models.Distance.COSINE,
             ),
         )
-        vectors = self.encoder.encode([park_to_text(p) for p in self.parks])
         self.qdrant.upload_points(
             collection_name=COLLECTION,
             points=[
@@ -102,4 +102,6 @@ class ParksRAG:
             temperature=0.2,
             max_tokens=300,
         )
-        return {"answer": completion.choices[0].message.content.strip(), "sources": results}
+        answer = completion.choices[0].message.content.strip()
+        answer = answer.removeprefix("Answer:").strip()  # small models sometimes echo the label
+        return {"answer": answer, "sources": results}

@@ -6,6 +6,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   rag:
     runs-on: ubuntu-latest
@@ -46,6 +49,14 @@ jobs:
 
       - name: Execute the notebook
         run: jupyter nbconvert --to notebook --execute --inplace rag_brazil_parks.ipynb
+
+      - name: Commit the executed notebook so its outputs show on GitHub
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add rag_brazil_parks.ipynb
+          git diff --cached --quiet || (git commit -m "Update executed notebook outputs [skip ci]" && git push)
 
       - name: Upload the executed notebook
         if: always()

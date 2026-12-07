@@ -102,7 +102,39 @@ print([park["name"] for park in result["sources"]])
 
 ## Example output
 
-SAMPLE_OUTPUT_PLACEHOLDER
+These are real outputs from the [end-to-end CI run](https://github.com/rodrigo-rac2/rag-brazil-national-parks/actions/workflows/rag-e2e.yml), with Phi-2 running in Llamafile on a GitHub Actions runner (CPU only).
+
+```text
+$ python app.py "I want to see humpback whales and go diving"
+
+Retrieved parks:
+  0.501  Parque Nacional Marinho dos Abrolhos (BA)
+  0.437  Parque Nacional Marinho de Fernando de Noronha (PE)
+  0.384  Parque Nacional do Viruá (RR)
+
+Answer:
+Parque Nacional Marinho dos Abrolhos (BA, Northeast) is the best park for you. It is Brazil's
+first marine national park and has the richest coral reefs in the South Atlantic. Humpback whales
+come here to breed and give birth, so you can see them in July to November. You can also enjoy
+scuba diving, snorkeling, whale watching and boat trips.
+```
+
+```text
+$ python app.py --region North "I want a multi-day boat trip on a jungle river"
+
+Retrieved parks:
+  0.416  Parque Nacional de Anavilhanas (AM)
+  0.407  Parque Nacional da Amazônia (PA, AM)
+  0.372  Parque Nacional do Jaú (AM)
+
+Answer:
+Parque Nacional do Jaú (AM, North) is the best option for a multi-day boat trip on a jungle river.
+It is one of the largest forest parks in South America and part of the UNESCO-listed Central Amazon
+Conservation Complex. It protects an entire blackwater river basin, reached on multi-day boat trips
+from Manaus or Novo Airão. Best time: all year; high water (May to July) allows canoeing in flooded forest.
+```
+
+The retrieval step does the heavy lifting: a 2.7B-parameter model running on a CPU gives focused, factual answers because it only has to reason over three relevant parks.
 
 ## Tech stack
 
