@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: rag-e2e-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   rag:
     runs-on: ubuntu-latest
