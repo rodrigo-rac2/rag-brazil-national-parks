@@ -65,7 +65,7 @@ pip install -r requirements.txt
 ./scripts/start_llamafile.sh
 ```
 
-On Windows, download the file from the [Phi-2 llamafile page](https://huggingface.co/Mozilla/phi-2-llamafile), rename it to end in `.exe` and run it with `--server --nobrowser --port 8080`.
+On Windows, download the file from the [Phi-2 llamafile page](https://huggingface.co/jartine/phi-2-llamafile), rename it to end in `.exe` and run it with `--server --nobrowser --port 8080`.
 
 **Option B: OpenAI or another OpenAI-compatible endpoint.**
 

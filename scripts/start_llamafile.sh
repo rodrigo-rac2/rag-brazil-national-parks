@@ -3,7 +3,7 @@
 set -euo pipefail
 
 MODEL_FILE="${MODEL_FILE:-phi-2.Q4_K_M.llamafile}"
-MODEL_URL="${MODEL_URL:-https://huggingface.co/Mozilla/phi-2-llamafile/resolve/main/${MODEL_FILE}}"
+MODEL_URL="${MODEL_URL:-https://huggingface.co/jartine/phi-2-llamafile/resolve/main/${MODEL_FILE}}"
 
 if [ ! -f "$MODEL_FILE" ]; then
   echo "Downloading $MODEL_FILE (about 1.7 GB)..."
