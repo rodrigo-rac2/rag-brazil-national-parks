@@ -95,9 +95,13 @@ class ParksRAG:
         context = "\n".join(f"- {park_to_text(p)}" for p in results)
         completion = self.llm.chat.completions.create(
             model=LLM_MODEL,
+            # Instructions, context and question go in one user message: small local models
+            # such as Phi-2 are not chat-tuned and sometimes echo a separate system prompt.
             messages=[
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {question}"},
+                {
+                    "role": "user",
+                    "content": f"{SYSTEM_PROMPT}\n\nContext:\n{context}\n\nQuestion: {question}\nAnswer:",
+                },
             ],
             temperature=0.2,
             max_tokens=300,
